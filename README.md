@@ -2,18 +2,18 @@
 
 Interpretador educacional de um subconjunto da linguagem Go, implementado inteiramente em C++.
 
-## 📋 Descrição
+## Descrição
 
 Este é um projeto educacional que implementa um interpretador funcional para um subconjunto simplificado da linguagem Go. O foco é em clareza, simplicidade e aprendizagem, não em performance ou compatibilidade total com Go.
 
-## 🎯 Objetivo
+## Objetivo
 
 Construir um interpretador capaz de:
 - Ler código estilo Go
 - Gerar uma Árvore de Sintaxe Abstrata (AST)
 - Executar o programa interpretando a AST
 
-## ✨ Funcionalidades Suportadas
+## Funcionalidades Suportadas
 
 ### Tipos de Dados
 - `int` - Números inteiros
@@ -78,7 +78,7 @@ var resultado int = add(2, 3)
 print(resultado)
 ```
 
-## 🚫 Não Implementado
+## Não Implementado
 
 - packages / imports
 - goroutines / channels
@@ -90,7 +90,7 @@ print(resultado)
 - reflection
 - bibliotecas padrão Go
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 minigo/
@@ -113,7 +113,7 @@ minigo/
     └── 06_fibonacci.go
 ```
 
-## 🔧 Compilação
+## Compilação
 
 ### Requisitos
 - g++ com suporte a C++17 ou superior
@@ -136,7 +136,7 @@ make clean
 make rebuild
 ```
 
-## 🚀 Uso
+## Uso
 
 ### Executar um programa
 ```bash
@@ -153,7 +153,7 @@ make rebuild
 ./minigo examples/06_fibonacci.go      # Fibonacci
 ```
 
-## 📚 Arquitetura
+## Arquitetura
 
 ### 1. Lexer (Análise Léxica)
 - **Arquivo:** `lexer.cpp`
@@ -225,7 +225,7 @@ Program
 - Avalia x + 3 = 8
 - Imprime 8
 
-## 💡 Exemplo Completo
+## Exemplo Completo
 
 ```go
 // Calcula fatorial de 5
@@ -245,7 +245,7 @@ var f5 int = fatorial(5)
 print(f5)  // Output: 120
 ```
 
-## 🐛 Tratamento de Erros
+## Tratamento de Erros
 
 O interpretador detecta e reporta:
 - Erros léxicos (caracteres inválidos)
@@ -253,7 +253,7 @@ O interpretador detecta e reporta:
 - Erros de execução (divisão por zero, variável não definida)
 - Erros de tipo (operações inválidas)
 
-## 📖 Palavras Reservadas
+## Palavras Reservadas
 
 - `var` - declaração de variável
 - `func` - declaração de função
@@ -267,7 +267,7 @@ O interpretador detecta e reporta:
 - `int` - tipo inteiro
 - `bool` - tipo booleano
 
-## 🔍 Detalhes de Implementação
+## Detalhes de Implementação
 
 ### Precedência de Operadores
 1. Primário (literais, identificadores, parênteses)
@@ -288,7 +288,7 @@ O interpretador detecta e reporta:
 - Sem tratamento de exceções
 - Sem otimizações de performance
 
-## 🎯 Propósito Educacional
+## Propósito Educacional
 
 Este projeto é ideal para:
 - Aprender sobre interpretadores e compiladores
@@ -297,11 +297,11 @@ Este projeto é ideal para:
 - Praticar C++ moderno (C++17)
 - Compreender escopo e ambientes de execução
 
-## 📝 Licença
+## Licença
 
 Projeto educacional de código aberto.
 
-## 👨‍💻 Autor
+## Autor
 
 Geraldo da Silva Mulopo. Estudante do curso de Informática.
 Desenvolvido como projeto educacional para ensino de interpretadores.
